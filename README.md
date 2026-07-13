@@ -14,7 +14,7 @@
 
 ### 🚀 About Me
 
-I'm a final-year Electronics & Communication Engineering student (2026) who builds at the intersection of **hardware and software** — from embedded firmware and RTL design to full-stack applications. I'm equally comfortable writing C for a microcontroller as I am building a Python backend, and I enjoy projects that require both.
+I'm a 2026 ECE graduate who builds at the intersection of **hardware and software** — from embedded firmware and RTL design to full-stack applications. I'm equally comfortable writing C for a microcontroller as I am building a Python backend, and I enjoy projects that require both.
 
 - 🔭 Currently deepening my skills in **cloud, containerization, and CI/CD** to complement my embedded/software foundation
 - 🌱 Strong fundamentals in **Data Structures & Algorithms**, Operating Systems, and Computer Architecture
